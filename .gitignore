@@ -1,0 +1,25 @@
+# Build output
+bin/
+obj/
+[Pp]ublish/
+TestResults/
+
+# IDE / user-specific
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Runtime artifacts - never commit
+logs/
+*.log
+*.dpapi.json
+
+# Backup folder
+/\[backup\]/
+
+# Release packages (scripts\Build-Release.ps1)
+artifacts/
+
+# Local deployment config copies (the template is src/SmtpToGraphRelay/appsettings.json)
+/appsettings.json

@@ -1,0 +1,28 @@
+<Project>
+  <!--
+    Central Package Management: every NuGet version lives here.
+    updates: run scripts\Update-Packages.ps1 (same-major updates only).
+  -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup Label="Service">
+    <PackageVersion Include="Azure.Identity" Version="1.21.0" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting.WindowsServices" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Options.DataAnnotations" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Graph" Version="6.13.0" />
+    <!-- Pinned above the Microsoft.Graph transitive version to pick up the fix for GHSA-7j59-v9qr-6fq9. -->
+    <PackageVersion Include="Microsoft.Kiota.Abstractions" Version="2.2.0" />
+    <PackageVersion Include="MimeKit" Version="5.2.1" />
+    <PackageVersion Include="Serilog.Extensions.Hosting" Version="11.0.1" />
+    <PackageVersion Include="Serilog.Settings.Configuration" Version="11.0.1" />
+    <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.2" />
+    <PackageVersion Include="Serilog.Sinks.File" Version="8.0.0" />
+    <PackageVersion Include="SmtpServer" Version="11.1.0" />
+    <PackageVersion Include="System.Security.Cryptography.ProtectedData" Version="11.0.1" />
+  </ItemGroup>
+  <ItemGroup Label="Tests">
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "SmtpToGraphRelay": {
+      "commandName": "Project",
+      "commandLineArgs": "--config=appsettings.json --dev",
+      "workingDirectory": "$(ProjectDir)"
+    }
+  }
+}
